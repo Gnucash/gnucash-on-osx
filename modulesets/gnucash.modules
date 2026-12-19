@@ -250,8 +250,8 @@
 
 <cmake id="gnucash"
         cmakeargs="-DGTEST_ROOT=${JHBUILD_SOURCE}/googletest-1.17.0/">
-   <branch module="gnucash/gnucash-5.17.tar.bz2"
-           checkoutdir="gnucash-5.17" repo="sourceforge" version="5.17" />
+   <branch module="gnucash/gnucash-5.18.tar.bz2"
+           checkoutdir="gnucash-5.18" repo="sourceforge" version="5.18" />
     <dependencies>
       <dep package="meta-gnucash-dependencies"/>
       <dep package="shared-mime-info-2.2"/>
@@ -315,8 +315,8 @@
 
  <cmake id="gnucash-docs"
         ninjaargs="html">
-   <branch  module="gnucash/gnucash-docs-5.17.tar.gz"
-            version="5.17" repo="sourceforge"/>
+   <branch  module="gnucash/gnucash-docs-5.18.tar.gz"
+            version="5.18" repo="sourceforge"/>
  </cmake>
 
  <cmake id="gnucash-unstable-docs"
